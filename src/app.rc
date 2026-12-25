@@ -1,0 +1,27 @@
+// SPDX-FileCopyrightText: 2026 dhlife09
+// SPDX-License-Identifier: GPL-3.0-only
+
+#include <winver.h>
+#include "app.h"
+1 ICON "src\\app.ico"
+2 ICON "src\\paused.ico"
+1 VERSIONINFO
+ FILEVERSION APP_FILE_VERSION
+ PRODUCTVERSION APP_FILE_VERSION
+ FILETYPE VFT_APP
+BEGIN
+ BLOCK "StringFileInfo"
+ BEGIN
+  BLOCK "040904B0"
+  BEGIN
+   VALUE "FileDescription", "KakaoTalkAdBlocker"
+   VALUE "FileVersion", APP_VERSION
+   VALUE "ProductName", "KakaoTalkAdBlocker"
+   VALUE "ProductVersion", APP_VERSION
+  END
+ END
+ BLOCK "VarFileInfo"
+ BEGIN
+  VALUE "Translation", 0x409, 1200
+ END
+END
